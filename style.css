@@ -1,0 +1,409 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    text-wrap: pretty;
+    /* border: 1px solid red; */
+}
+
+:root {
+    --primaryColor: rgb(59, 158, 14);
+    --secondaryColor: #666666;
+    --tertiaryColor: #343A40;
+    --darkColor: #212529;
+    --lightColor: #fff;
+    --regularFont: 1.6rem;
+    --headingFont: 2.5rem;
+    --ffPrimary: "PT Serif", serif;
+    --ffSecondary: "Open Sans", sans-serif;
+
+}
+
+html {
+    font-size: 62.5%;
+    overflow-x: hidden;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #ffffff;
+    font-family: var(--ffPrimary);
+    color: var(--darkColor);
+    font-size: var(--regularFont);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    font-optical-sizing: auto;
+}
+
+h1,
+h2,
+h3,
+h4,
+h6,
+p {
+    text-wrap: balance;
+}
+
+input,
+textarea,
+button {
+    font-family: inherit;
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+li {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* :::PARENT CONTAINER Code Starts here::: */
+
+header {
+    /* background-color: #13c6bd; */
+    width: 100%;
+    /* Full Screensize */
+    height: auto;
+    /* content Height */
+}
+
+main {
+    /* background-color: #ffbf00; */
+    width: 100%;
+    height: auto;
+}
+
+footer {
+    /* background-color: #89f357; */
+    width: 100%;
+    height: auto;
+}
+
+button {
+    background-color: var(--primaryColor);
+    font-family: var(--ffPrimary);
+    color: var(--lightColor);
+    font-size: 2rem;
+    font-weight: 400;
+    line-height: 0.8;
+    cursor: pointer;
+    border: none;
+    border-radius: 0.5rem;
+    padding: 1rem 2rem;
+    transition: background-color 0.2s ease;
+}
+
+button:hover {
+    background-color: var(--darkColor);
+    color: var(--lightColor);
+    transition: background-color 0.2s ease;
+}
+
+header {
+
+    width: 100%;
+    height: auto;
+}
+
+main {
+
+    width: 100%;
+    height: auto;
+}
+
+footer {
+
+    width: 100%;
+    height: auto;
+}
+
+.navBar {
+    padding: 2rem 3rem 0rem;
+}
+
+.navBarContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.navBarBodyone {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.navBarBlockone {
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+
+.navBarBoxone h1 {
+    font-family: var(--ffPrimary);
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--darkColor);
+}
+
+.navBarBlocktwo {
+    display: flex;
+    justify-content: end;
+    align-items: end;
+}
+
+.navBarBoxtwo {
+    display: flex;
+}
+
+.navBarBoxtwo img {
+    width: auto;
+    height: 5rem;
+    margin-right: 1rem;
+}
+
+.navBarBoxtwo button {
+    margin-right: 1rem;
+}
+
+.navBarBodytwo {
+    padding: 1rem 3rem;
+    border-top: 1px solid #dce7eb;
+    border-bottom: 1px solid #dce7eb;
+    margin: 3rem 0rem;
+}
+
+.navBarBoxthree ul {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.navBarBoxthree ul li a {
+    font-family: var(--ffPrimary);
+    font-size: 1.9rem;
+    font-weight: 700;
+    color: var(--tertiaryColor);
+    margin-right: 14rem;
+}
+
+.availableProducts {
+    padding: 3rem;
+}
+
+.availableProductsContainer {
+    max-width: 1200px;
+    margin: auto;
+}
+
+.availableProductsBody {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 2rem;
+}
+
+.availableProductsCardHeader {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.availableProductsCardHeader figure img {
+    width: auto;
+    height: 30rem;
+    border-radius: 0.8rem;
+}
+
+.availableProductsCardMain {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.availableProductsCardMain h3 {
+    font-family: var(--ffSecondary);
+    font-weight: 600;
+    font-size: 2rem;
+    color: var(--darkColor);
+}
+
+.availableProductsCardMain p {
+    font-family: var(--ffSecondary);
+    font-weight: 500;
+    font-size: 1.5rem;
+    color: var(--darkColor);
+}
+
+
+/* ::::: RESPONSIVE DESIGN DEVICE SIZES ::::: */
+
+/* for Responsive Target the ROW Code (display:grid) */
+.navBarBoxthree #iconToggle {
+    cursor: pointer;
+  }
+  
+  .navBarBoxthree .hamburgerIcon {
+    color: var(--lightColor);
+    font-size: 2rem;
+    background-color: var(--primaryColor);
+    padding: 0.25rem 1rem 0.1rem;
+    display: none;
+}
+
+  
+  .navBarBoxthree #iconToggle {
+    display: none;
+  }
+  
+  .navBarBoxthree .hamburgerIcon {
+    display: none;
+  }
+
+/* Small devices (landscape phones, upto 576px and below) */
+/* @media (width <=576px) */
+@media (max-width: 576px) {
+    .grid-1,
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+      grid-template-columns: 1fr;
+      padding: 0rem 1rem;
+    }
+    .navBarBoxthree .hamburgerIcon {
+        display: block;
+        position: absolute;
+        top: 3rem;
+        right: 6rem;
+        cursor: pointer;
+      }
+    
+      .navLinks {
+        /* flex-direction: column; */
+        /* display: none; */
+      }
+    
+      #iconToggle:checked~.navLinks {
+        display: flex;
+      }
+    
+      .navLinks li {
+        padding: 2rem 0rem 0rem;
+      }
+    .navBarBodyone{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .navBarBlockone{
+        display: flex;
+        justify-content: start;
+    }
+    .navBarBodytwo{
+        padding: 0rem;
+    }
+    .navBarBlocktwo{
+        display: flex;
+        justify-content: end;
+        display: none;
+    }
+    .navBarBoxthree ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        display: none;
+        align-items: end;
+    
+    }
+    .navBarBodytwo ul li a{
+        margin-right: 3rem;
+    }
+    .availableProductsBody{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+  }
+  
+  /* Medium devices (tablets, upto 768px and above) */
+  /* @media (width >=577px) and (width <=768px) */
+  @media (min-width: 577px) and (max-width: 768px) {
+    /* write code here */
+  }
+  
+  /* Large devices (Laptops, upto 992px and above) */
+  /* @media (width >=769px) and (width <=992px) */
+  @media (min-width: 769px) and (max-width: 992px) {
+    /* write code here */
+    .navBarBoxthree .hamburgerIcon {
+        display: block;
+        position: absolute;
+        top: 3rem;
+        right: 6rem;
+        cursor: pointer;
+      }
+    
+      .navLinks {
+        /* flex-direction: column; */
+        /* display: none; */
+      }
+    
+      #iconToggle:checked~.navLinks {
+        display: flex;
+      }
+    
+      .navLinks li {
+        padding: 2rem 0rem 0rem;
+      }
+    .navBarBodyone{
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .navBarBlockone{
+        display: flex;
+        justify-content: start;
+    }
+    .navBarBodytwo{
+        padding: 0rem;
+    }
+    .navBarBlocktwo{
+        display: flex;
+        justify-content: end;
+        display: none;
+    }
+    .navBarBoxthree ul{
+        display: flex;
+        flex-direction: column;
+        justify-content: end;
+        display: none;
+        align-items: end;
+    
+    }
+    .navBarBodytwo ul li a{
+        margin-right: 3rem;
+    }
+    .availableProductsBody{
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+    }
+  }
+  
+  /* X-Large devices (large desktops, upto 1200px and above) */
+  /* @media (width >=993px) and (width <=1200px) */
+  @media (min-width: 993px) and (max-width: 1200px) {
+    /* write code here */
+  }
+  
+  /* XX-Large devices (larger desktops, upto 1400px and above) */
+  /* @media (width >=1200px) */
+  @media (min-width: 1201px) {
+    /* write code here */
+  }
